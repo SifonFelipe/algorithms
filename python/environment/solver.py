@@ -9,5 +9,5 @@ class Solver(ABC):
         self.name = name
 
     @abstractmethod
-    def solve(self, input_data):
+    def solve(self, **input_data):
         pass

@@ -1,5 +1,6 @@
 from environment import Solver
 
+
 class BinarySearchSolver(Solver):
     def solve(self, **input_data):
         """
@@ -25,4 +26,3 @@ class BinarySearchSolver(Solver):
                 low = mid+1
 
         return -1
-
